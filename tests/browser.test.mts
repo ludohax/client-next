@@ -122,6 +122,14 @@ test(
         await page.waitForFunction(() => location.pathname === '/');
         await page.goto(origin + route);
         await page.waitForSelector('#phone');
+        const loadedPoppinsWeights = await page.evaluate(async () => {
+          await document.fonts.ready;
+          return Array.from(document.fonts)
+            .filter((face) => face.family === 'Poppins' && face.status === 'loaded')
+            .map((face) => face.weight);
+        });
+        assert.ok(loadedPoppinsWeights.includes('400'), route + ' body font');
+        assert.ok(loadedPoppinsWeights.includes('700'), route + ' button font');
         await page.type('#phone', customer.phone);
         await page.waitForFunction(() =>
           Array.from(document.querySelectorAll('button')).some(
