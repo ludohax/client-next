@@ -12,16 +12,16 @@ import DiamondCredit from './diamonds/Credit';
 import DiamondDebit from './diamonds/Debit';
 
 export {
-	BuyChipsCard,
-	LostCard,
-	PenaltyCard,
-	ReferBonusCard,
-	SpinNWinCard,
-	ReversalCard,
-	WonCard,
-	WithdrawalCard,
-	CancelCard,
-	DisputeCard,
-	DiamondDebit,
-	DiamondCredit,
+  BuyChipsCard,
+  LostCard,
+  PenaltyCard,
+  ReferBonusCard,
+  SpinNWinCard,
+  ReversalCard,
+  WonCard,
+  WithdrawalCard,
+  CancelCard,
+  DisputeCard,
+  DiamondDebit,
+  DiamondCredit,
 };

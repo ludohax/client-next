@@ -1,7 +1,7 @@
 //import { API_URL, getHeader } from '../../utils';
 
 export default function registerLocation() {
-	//navigator.geolocation.getCurrentPosition(onEvent, console.error);
+  //navigator.geolocation.getCurrentPosition(onEvent, console.error);
 }
 
 //async function onEvent(event) {

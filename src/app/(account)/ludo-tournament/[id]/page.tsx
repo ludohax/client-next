@@ -3,11 +3,20 @@ import dynamic from 'next/dynamic';
 import ScreenContainer from '@/components/ScreenContainer';
 import { useSession } from '@/session/Session';
 import LoadingSpinner from '@/components/LoadingSpinner';
-const Screen = dynamic(() => import('@/features/tournament/ludo/DetailPage'), {ssr:false, loading:LoadingSpinner});
+const Screen = dynamic(() => import('@/features/tournament/ludo/DetailPage'), {
+  ssr: false,
+  loading: LoadingSpinner,
+});
 
 export default function Page() {
   const { user, socket, socketInitiated, fetchUser } = useSession();
-  return <ScreenContainer><Screen socket={socket}
-									socketInitiated={socketInitiated}
-									currentUser={user} /></ScreenContainer>;
+  return (
+    <ScreenContainer>
+      <Screen
+        socket={socket}
+        socketInitiated={socketInitiated}
+        currentUser={user}
+      />
+    </ScreenContainer>
+  );
 }

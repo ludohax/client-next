@@ -203,3 +203,6 @@
 				align-items: center;
 				display: flex;
 			}
+
+@keyframes spinner-ring {from {transform:rotate(0deg)} to {transform:rotate(360deg)}}
+@keyframes fade {0%,100% {opacity:.5} 50% {opacity:1}}

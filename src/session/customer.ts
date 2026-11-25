@@ -2,9 +2,9 @@ export interface LevelDetails {
   level: number;
   title: string;
   privileges: {
-    games: {maxAmountPerGame: number; appModeAllowed?: boolean};
-    deposit: {maxPerTransaction: number};
-    withdraw: {maxPerTransaction: number};
+    games: { maxAmountPerGame: number; appModeAllowed?: boolean };
+    deposit: { maxPerTransaction: number };
+    withdraw: { maxPerTransaction: number; perTransactionLimit?: number };
   };
 }
 export interface Customer {
@@ -26,14 +26,35 @@ export interface Customer {
   displayFirstDepositPopup: boolean;
   supportBlocked?: boolean;
   dummyModeAccount?: boolean;
-  pan?: {status?: string; name?: string; panNumber?: string} | null;
+  pan?: { status?: string; name?: string; panNumber?: string } | null;
   levelDetails: LevelDetails;
   playerInfo: Record<string, number>;
   lastUsedUpiIdForWithdraw?: string;
 }
 export const guest: Customer = {
-  _id:'', username:'', fullName:'', phone:'', otpConfirmed:false, wallet:0, wallet2:0,
-  diamondsBalance:0, referBallance:0, totalRefer:0, avatar:'', isVerified:false,
-  appModeAllowed:false, isTestAccount:false, displayFirstDepositPopup:false, playerInfo:{},
-  levelDetails:{level:0,title:'',privileges:{games:{maxAmountPerGame:0},deposit:{maxPerTransaction:0},withdraw:{maxPerTransaction:0}}},
+  _id: '',
+  username: '',
+  fullName: '',
+  phone: '',
+  otpConfirmed: false,
+  wallet: 0,
+  wallet2: 0,
+  diamondsBalance: 0,
+  referBallance: 0,
+  totalRefer: 0,
+  avatar: '',
+  isVerified: false,
+  appModeAllowed: false,
+  isTestAccount: false,
+  displayFirstDepositPopup: false,
+  playerInfo: {},
+  levelDetails: {
+    level: 0,
+    title: '',
+    privileges: {
+      games: { maxAmountPerGame: 0 },
+      deposit: { maxPerTransaction: 0 },
+      withdraw: { maxPerTransaction: 0 },
+    },
+  },
 };

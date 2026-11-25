@@ -1,3 +1,7 @@
+# Customer frontend rewrite
+
+Read the shared workspace guide in `../api/AGENTS.md` when available. Use the customer API and realtime repositories to verify contracts. Run local commands from this repository.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

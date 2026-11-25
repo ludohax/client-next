@@ -13,64 +13,64 @@ dayjs.extend(duration);
 
 const ZONE = 'Asia/Kolkata';
 
-const useLeaderboardTimer = (selectedWeek:Week | null) => {
-	const [timeRemaining, setTimeRemaining] = useState<string | null>(null);
-	const [isLastDay, setIsLastDay] = useState(false);
-	const [timerExpired, setTimerExpired] = useState(false);
+const useLeaderboardTimer = (selectedWeek: Week | null) => {
+  const [timeRemaining, setTimeRemaining] = useState<string | null>(null);
+  const [isLastDay, setIsLastDay] = useState(false);
+  const [timerExpired, setTimerExpired] = useState(false);
 
-	useEffect(() => {
-		if (!selectedWeek || selectedWeek.status?.toLowerCase() !== 'live') {
-			setTimeRemaining(null);
-			setIsLastDay(false);
-			setTimerExpired(false);
-			return;
-		}
+  useEffect(() => {
+    if (!selectedWeek || selectedWeek.status?.toLowerCase() !== 'live') {
+      setTimeRemaining(null);
+      setIsLastDay(false);
+      setTimerExpired(false);
+      return;
+    }
 
-		const [, rawEnd] = selectedWeek.dateRange.split(' TO ');
-		if (!rawEnd) return;
-		const fixedEnd = rawEnd
-			.trim()
-			.toLowerCase()
-			.replace(/\b\w/g, (c: string) => c.toUpperCase());
-		const endOfTargetDay = dayjs
-			.tz(fixedEnd, 'DD-MMMM-YYYY', ZONE)
-			.endOf('day');
+    const [, rawEnd] = selectedWeek.dateRange.split(' TO ');
+    if (!rawEnd) return;
+    const fixedEnd = rawEnd
+      .trim()
+      .toLowerCase()
+      .replace(/\b\w/g, (c: string) => c.toUpperCase());
+    const endOfTargetDay = dayjs
+      .tz(fixedEnd, 'DD-MMMM-YYYY', ZONE)
+      .endOf('day');
 
-		const tick = () => {
-			const now = dayjs().tz(ZONE);
+    const tick = () => {
+      const now = dayjs().tz(ZONE);
 
-			const lastDay = now.isSame(endOfTargetDay, 'day');
-			setIsLastDay(lastDay);
+      const lastDay = now.isSame(endOfTargetDay, 'day');
+      setIsLastDay(lastDay);
 
-			if (!lastDay) {
-				setTimeRemaining(null);
-				setTimerExpired(false);
-				return;
-			}
+      if (!lastDay) {
+        setTimeRemaining(null);
+        setTimerExpired(false);
+        return;
+      }
 
-			const msLeft = endOfTargetDay.diff(now);
+      const msLeft = endOfTargetDay.diff(now);
 
-			if (msLeft <= 0) {
-				setTimeRemaining(null);
-				setTimerExpired(true);
-				return;
-			}
+      if (msLeft <= 0) {
+        setTimeRemaining(null);
+        setTimerExpired(true);
+        return;
+      }
 
-			const d = dayjs.duration(msLeft);
-			const hh = String(d.hours()).padStart(2, '0');
-			const mm = String(d.minutes()).padStart(2, '0');
-			const ss = String(d.seconds()).padStart(2, '0');
-			setTimeRemaining(`${hh}:${mm}:${ss}`);
-			setTimerExpired(false);
-		};
+      const d = dayjs.duration(msLeft);
+      const hh = String(d.hours()).padStart(2, '0');
+      const mm = String(d.minutes()).padStart(2, '0');
+      const ss = String(d.seconds()).padStart(2, '0');
+      setTimeRemaining(`${hh}:${mm}:${ss}`);
+      setTimerExpired(false);
+    };
 
-		tick();
-		const id = setInterval(tick, 1000);
+    tick();
+    const id = setInterval(tick, 1000);
 
-		return () => clearInterval(id);
-	}, [selectedWeek]);
+    return () => clearInterval(id);
+  }, [selectedWeek]);
 
-	return { timeRemaining, isLastDay, timerExpired };
+  return { timeRemaining, isLastDay, timerExpired };
 };
 
 export default useLeaderboardTimer;

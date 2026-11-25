@@ -6,32 +6,38 @@
     "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "next start",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:public": "node --experimental-strip-types --test tests/public-routes.test.mts",
+    "test:browser": "node --experimental-strip-types --test tests/browser.test.mts",
+    "test:games": "node --experimental-strip-types --test tests/games.test.mts",
+    "dev:game-fixtures": "NEXT_PUBLIC_LUDO_CLASSIC_PROTOCOL_KEY=local-fixture-key-32-characters! NEXT_PUBLIC_LUDO_TOURNAMENT_PROTOCOL_KEY=local-fixture-key-32-characters! NEXT_PUBLIC_SNL_PROTOCOL_KEY=local-fixture-key-32-characters! next dev --webpack"
   },
   "dependencies": {
-    "react-toastify": "9.0.1",
     "bootstrap": "5.3.3",
-    "react-bootstrap": "2.10.9",
-    "react-bootstrap-icons": "1.11.5",
-    "react-image-file-resizer": "0.4.8",
-    "lottie-react": "2.4.1",
+    "crypto-js": "4.2.0",
     "dayjs": "1.11.13",
     "firebase": "12.3.0",
+    "lottie-react": "2.4.1",
     "multicoin-address-validator": "0.5.26",
-    "socket.io-client": "4.8.1",
-    "phaser": "3.88.2",
-    "crypto-js": "4.2.0",
-    "socket.io-msgpack-parser": "3.0.2",
     "next": "16.4.6",
+    "phaser": "3.88.2",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-bootstrap": "2.10.9",
+    "react-bootstrap-icons": "1.11.5",
+    "react-dom": "19.3.1",
+    "react-image-file-resizer": "0.4.8",
+    "react-toastify": "9.0.1",
+    "socket.io-client": "4.8.1",
+    "socket.io-msgpack-parser": "3.0.2"
   },
   "devDependencies": {
-    "typescript": "5.9.3",
+    "@types/crypto-js": "^4.2.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.0.0",
-    "@types/crypto-js": "^4.2.0",
-    "@types/uuid": "^8.3.0"
+    "@types/uuid": "^8.3.0",
+    "puppeteer-core": "24.4.0",
+    "socket.io": "4.8.1",
+    "typescript": "5.9.3"
   }
 }

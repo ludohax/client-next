@@ -1,2 +1,4 @@
-import {redirect} from 'next/navigation';
-export default function Page(){redirect('/missing-deposit/select');}
+import { redirect } from 'next/navigation';
+export default function Page() {
+  redirect('/missing-deposit/select');
+}
