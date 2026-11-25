@@ -1,0 +1,42 @@
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item {
+	cursor: initial;
+	position: relative;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .icon-medal {
+	position: absolute;
+	right: 3px;
+	top: -5px;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-status {
+	text-align: left;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-status.green {
+	color: #008000;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-status.blue {
+	color: #1a76fd;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-status.red {
+	color: red;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-status span {
+	font-weight: 600;
+	color: black;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-entry-button {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.your-tournament-list-item .list-rs .tournament-entry-button button.return-game {
+	background-color: #008000;
+	color: white;
+}

@@ -1,0 +1,130 @@
+body {
+    font-family: 'exo2', Poppins;
+}
+
+.fs-12 {
+    font-size: .75rem;
+}
+
+.fs-14 {
+    font-size: .875rem;
+}
+
+.fs-16 {
+    font-size: 1rem;
+}
+
+.fs-22 {
+    font-size: 1.375rem;
+}
+
+.btn-warning {
+    --bs-btn-bg: #FFCA37;
+    --bs-btn-border-color: #FFCA37;
+    --bs-btn-disabled-bg: #FFCA37;
+    --bs-btn-disabled-border-color: #FFCA37;
+}
+
+.btn-secondary {
+    --bs-btn-bg: #0000004D;
+    --bs-btn-border-color: transparent;
+    --bs-btn-disabled-bg: #0000004D;
+    --bs-btn-disabled-border-color: #0000004D;
+}
+
+.tab-buttons {
+    margin-bottom: 1.875rem;
+}
+
+.tab-buttons button {
+    font-family: Poppins;
+    font-size: 15px;
+    border-radius: 2.5rem;
+    width: 100%;
+}
+
+.steps-refer {
+    margin-top: 2.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.steps-refer .step-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 4.75rem;
+    width: 4.75rem;
+    border: 1px dashed #000;
+    background-color: #ffff;
+}
+
+.steps-refer .step-item.active {
+    border: 1px dashed #FFC107;
+}
+
+.steps-refer .step-item.active .step {
+    color: #FFC107;
+}
+
+.steps-refer .step-item .step {
+    font-size: .75rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.steps-refer .step-title {
+    font-family: exo2;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: .625rem;
+}
+
+.steps-refer .step-p {
+    font-family: exo2;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.table-badge {
+    position: relative;
+    background-image: url("/media/svg/table-star.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 36px;
+    height: 36px;
+}
+
+.table-badge .tbadge span {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: .9375rem;
+    font-weight: 700;
+}
+
+.table-badge.hexa {
+    background-image: url("/media/svg/table-hexa.svg");
+    width: 32px;
+    height: 32px;
+}
+
+/* your earnings */
+
+.your-earnings .title {
+    font-family: exo2;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.your-earnings h1 {
+    font-family: Poppins;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.your-earnings p {
+    font-family: exo2;
+    font-size: 12px;
+    font-weight: 600;
+}

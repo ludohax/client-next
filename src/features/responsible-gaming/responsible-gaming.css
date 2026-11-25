@@ -1,0 +1,68 @@
+.responsible-gaming-page {
+	padding: 20px 16px 40px;
+	overflow-y: auto;
+	height: calc(100dvh - 70px);
+}
+
+.responsible-gaming-content {
+	max-width: 600px;
+	margin: 0 auto;
+	text-align: left;
+}
+
+.responsible-gaming-content h1 {
+	font-size: 22px;
+	font-weight: 700;
+	color: #1a1a1a;
+	margin-bottom: 4px;
+}
+
+.responsible-gaming-updated {
+	font-size: 13px;
+	color: #888;
+	margin-bottom: 24px;
+}
+
+.responsible-gaming-content section {
+	margin-bottom: 20px;
+}
+
+.responsible-gaming-content h2 {
+	font-size: 16px;
+	font-weight: 600;
+	color: #1a1a1a;
+	margin-bottom: 6px;
+}
+
+.responsible-gaming-content p {
+	font-size: 14px;
+	line-height: 1.6;
+	color: #444;
+	margin: 0;
+}
+
+.responsible-gaming-acknowledgement {
+	margin-top: 28px;
+	padding: 16px;
+	background: #fff8e1;
+	border-left: 4px solid #ffca37;
+	border-radius: 6px;
+}
+
+.responsible-gaming-acknowledgement p {
+	font-size: 14px;
+	line-height: 1.6;
+	color: #1a1a1a;
+	margin: 0;
+}
+
+.responsible-gaming-contact {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid #eee;
+}
+
+.responsible-gaming-contact a {
+	color: #6c3baa;
+	text-decoration: underline;
+}

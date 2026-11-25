@@ -1,0 +1,7 @@
+.nav-tabs>.nav-item {
+    flex: 1 0 auto !important;
+}
+
+.nav-link.active {
+    font-weight: bold !important;
+}

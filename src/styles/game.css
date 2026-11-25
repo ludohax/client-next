@@ -1,0 +1,182 @@
+.status-indicator {
+    height: 10px;
+    width: 10px;
+    background-color: #32cd32;
+    border-radius: 50%;
+}
+
+.fw-bold {
+    font-weight: 700;
+}
+
+.fw-semibold {
+    font-weight: 600;
+}
+
+.tournament-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.image-container {
+    position: relative;
+}
+
+.outer-main-image {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 140px;
+    width: 100%;
+    display: block;
+}
+
+.inner-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50%;
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+}
+
+.white-bg-image {
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    pointer-events: none;
+}
+
+.inner-ludo-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+}
+
+.token-left,
+.token-right {
+    position: absolute;
+    width: 8%;
+    bottom: 0;
+}
+
+.token-left {
+    left: 5%;
+}
+
+.token-right {
+    right: 5%;
+}
+
+.text-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 10px;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.mega-tournament {
+    font-family: exo2;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.prize-info {
+    font-family: exo2;
+    font-size: 12px;
+    white-space: nowrap;
+    color: #000;
+}
+
+.play-now-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    transition: transform 0.1s ease-in-out, opacity 0.1s ease-in-out;
+    appearance: none;
+    outline: none;
+}
+
+.play-now-button:focus,
+.play-now-button:hover,
+.play-now-button:active {
+    background: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.play-now-button:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+
+.play-now-button-image {
+    width: 100%;
+    height: auto;
+}
+
+.new-badge {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    background-color: white;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 0 20px 20px 0;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+    gap: 5px;
+}
+
+.new-badge-icon {
+    width: 18px;
+    height: 18px;
+}
+
+.play-button {
+    background-color: #FFCA37;
+    color: black;
+    padding: 08px 18px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-family: Poppins;
+}
+
+.play-button:focus,
+.play-button:hover,
+.play-button:active {
+    background: none;
+    outline: none;
+    box-shadow: none;
+    background-color: #ffc000;
+    color: black;
+}

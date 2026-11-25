@@ -1,0 +1,90 @@
+.bottom-bar {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	width: 100%;
+	/* max-width: 480px; */
+	background-color: white;
+	border-top: 1px solid #d1d5db;
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	padding: 0.75rem 0;
+	z-index: 50;
+	box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.09);
+}
+
+.menu-item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	font-size: 0.75rem;
+	cursor: pointer;
+	transition: color 0.3s;
+	color: #6b7280;
+	flex: 1;
+}
+
+.menu-item.active {
+	color: #FFBB00;
+}
+
+.floating-button {
+	position: absolute;
+	top: -2.2rem;
+	/* Adjusted for better visual alignment */
+	transform: translateX(-50%);
+	background-color: white;
+	border-radius: 50%;
+	box-shadow: 0 0 7px 0 rgba(0, 0, 0, 0.188);
+	/* Increased shadow */
+	padding: 15px;
+	/* Increased padding */
+	border: 2px solid #d1d5db;
+	/* Increased border thickness */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	cursor: pointer;
+	left: 50%;
+}
+
+.floating-button.active {
+	color: #FFBB00;
+}
+
+.menu-icon {
+	width: 24px;
+	height: 24px;
+}
+
+.floating-icon {
+	font-size: 1.5rem;
+	color: #C5C5C5;
+}
+
+.add-money-label {
+	margin-top: 4px;
+	font-size: 0.75rem;
+	color: #6b7280;
+}
+
+@media (min-width: 640px) {
+	.bottom-bar {
+		max-width: 480px;
+	}
+
+	.menu-item {
+		font-size: 0.875rem;
+	}
+
+	.floating-button {
+		top: -2.8rem;
+		padding: 1.5rem;
+	}
+
+	.floating-icon {
+		font-size: 1.75rem;
+	}
+}

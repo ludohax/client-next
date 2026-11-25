@@ -1,0 +1,88 @@
+.add-money-container {
+    margin: 15px;
+    border-radius: 10px;
+    border-top: none;
+}
+
+.add-money-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-money-title {
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.add-money-title h1 {
+    font-size: 24px;
+    font-family: 'exo2';
+    font-weight: bold;
+}
+
+.add-money-wallet-icon {
+    position: relative;
+    text-align: end;
+}
+
+.input-error {
+    position: relative;
+}
+
+.input-error small {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #dc3545;
+}
+
+.enter-amount {
+    font-family: 'exo2';
+    font-size: 20px;
+    border: 2px solid #929292;
+    border-width: 2px;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+}
+
+.enter-amount-input {
+    font-family: 'Poppins';
+    font-size: 20px;
+    outline: none;
+    background-color: none;
+    border: none;
+    box-shadow: none;
+}
+
+.enter-amount-input:focus {
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+
+.enter-amount-input:focus-within {
+    border: none;
+    outline: none;
+    border-color: #B4B4B4;
+    box-shadow: none;
+}
+
+.add-amount-btn-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.add-amount-btn {
+    width: 5.1rem;
+    padding-top: 3px;
+    padding-bottom: 0;
+    color: #000;
+    border-color: #FFCA37;
+    border-width: 2px;
+    border-radius: 10px;
+}

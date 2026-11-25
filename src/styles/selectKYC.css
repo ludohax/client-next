@@ -1,0 +1,134 @@
+.select-kyc-container {
+    border-radius: 10px;
+    margin: 15px;
+    border-top: none;
+}
+
+.select-kyc-title {
+    align-items: center;
+    margin-left: 20px;
+    font-family: "exo2";
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.select-kyc-title img {
+    margin-left: 10px;
+}
+
+.add-money-wallet-icon {
+    position: relative;
+    text-align: end;
+}
+
+.kyc-method-details {
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+}
+
+.kyc-method-title {
+    text-align: start;
+    font-family: "Poppins";
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+}
+
+.kyc-method-description {
+    font-family: "Poppins";
+    font-size: 14px;
+    font-weight: 400;
+    color: #000;
+}
+
+
+
+/* Hide the default radio button */
+.kyc-radio {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Create a custom radio button */
+.radio-custom {
+    margin-left: 15px;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: relative;
+}
+
+/* Style for checked state */
+input[type="radio"]:checked+.radio-custom {
+    border-color: #FFD700;
+}
+
+input[type="radio"]:checked+.radio-custom::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #FFD700;
+}
+
+.kyc-method-option {
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    /* padding: 15px; */
+    margin: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.kyc-method-option.selected {
+    border: 2px solid #FFD700;
+}
+
+.kyc-disclaimer {
+    font-family: "exo2";
+    font-size: 12px;
+    text-align: center;
+    opacity: 0.5;
+    line-height: 1.5;
+    padding: 0 15px;
+}
+
+.method-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.method-option {
+    margin: 15px;
+    position: relative;
+    border: 2px solid #929292;
+    border-radius: 10px;
+    transition: border-color 0.3s ease-in-out;
+}
+
+.method-option.selected-method {
+    border: 2px solid #FFD700;
+    border-radius: 10px;
+    background-color: #fffbee;
+}
+
+.method-option label {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    cursor: pointer;
+    width: 100%;
+}

@@ -1,0 +1,139 @@
+.bottom-sheet-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1000;
+    transition: opacity 0.3s ease;
+}
+
+.bottom-sheet-modal {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px 16px 0 0;
+    padding: 16px;
+    position: relative;
+    transform: translateY(100%);
+    transition: transform 0.3s ease-out;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+
+.bottom-sheet-modal.visible {
+    transform: translateY(0);
+}
+
+/* Modal header styles */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 4px;
+}
+
+.modal-header h4 {
+    margin: 0;
+    font-family: 'exo2';
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* Modal body styles */
+.modal-body {
+    padding: 10px 0;
+    text-align: start;
+}
+
+.modal-body p {
+    font-family: 'exo2';
+    font-size: 14px;
+    color: #000;
+    opacity: 0.5;
+    align-items: start;
+}
+
+/* Detail row styles */
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-size: 14px;
+    font-family: 'exo2';
+    color: #000;
+    font-weight: 600;
+}
+
+.tds-row {
+    color: #E53935;
+}
+
+.total-row {
+    font-family: 'exo2';
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.bonus-row {
+    color: #4CAF50;
+    font-weight: 500;
+}
+
+.bonus-amount {
+    color: #4CAF50;
+}
+
+.separator {
+    height: 1px;
+    background-color: #000;
+    margin: 15px 0;
+    opacity: 0.5;
+}
+
+.confirmation-text {
+    font-family: 'exo2';
+    font-size: 12px;
+    color: #000;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    opacity: 0.5;
+}
+
+/* Button styles */
+.confirm-button {
+    background-color: #FFCA37;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.confirm-button:hover {
+    background-color: #EFBA27;
+}
+
+.confirm-button:disabled {
+    background-color: #E0E0E0;
+    color: #9E9E9E;
+    cursor: not-allowed;
+}

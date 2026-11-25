@@ -1,0 +1,229 @@
+.no-data-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    padding: 20px;
+    margin: 50px;
+}
+
+.empty-list-image {
+    opacity: 0.3;
+}
+
+.no-data-text {
+    font-size: 16px;
+    color: #6c757d;
+    margin: 0;
+}
+
+.go-back-button {
+    padding: 10px 20px;
+    width: 100%;
+}
+
+.tds-list-container {
+    padding: 16px;
+}
+
+.total-tds-section {
+    background-color: #FFF;
+    border-bottom: 2px solid black;
+    padding: 16px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+
+.tds-card {
+    background-color: #FFF;
+    border-radius: 8px;
+    box-shadow:
+        rgba(0, 0, 0, 0.5) 0px 0.0625em 0.0625em,
+        rgba(0, 0, 0, 0.30) 0px 0.25em 1em,
+        rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+    overflow: hidden;
+    margin-bottom: 32px;
+}
+
+.total-tds-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.total-tds-amount {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 32px;
+}
+
+.tax-sticker {
+    padding: 4px 8px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    position: absolute;
+    top: 16px;
+    right: 16px;
+}
+
+.tax-moneybag {
+    width: 40px;
+    height: 50px;
+    opacity: 0.5;
+}
+
+
+.month-summary-section {
+    display: flex;
+    justify-content: space-between;
+    background-color: #e9ecef;
+    padding: 16px;
+    border-radius: 8px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.month-summary-item {
+    text-align: center;
+}
+
+.month-summary-item p {
+    margin: 0;
+}
+
+.month-summary-item .month-amount {
+    font-size: 18px;
+}
+
+.month-summary-separator {
+    border-left: 1px solid #ced4da;
+    margin: 0 8px;
+}
+
+.tds-info-container {
+    display: inline-flex;
+    align-items: center;
+    font-size: 12px;
+    color: #6c757d;
+    line-height: 1.5;
+    max-width: 100%;
+    text-align: left;
+}
+
+.tds-info-text {
+    flex-grow: 1;
+    word-break: break-word;
+}
+
+.pan-details-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFF;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 32px;
+    border: 1px solid;
+
+}
+
+.pan-details-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pan-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.pan-text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pan-number-label {
+    text-align: start;
+    padding-left: 15px;
+    font-family: Poppins;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.pan-number {
+    text-align: start;
+    padding-left: 15px;
+    font-family: Poppins;
+    font-size: 14px;
+    margin: 0;
+    margin-top: 8px;
+    line-height: 1.2;
+}
+
+.pan-verification {
+    display: flex;
+    align-items: center;
+}
+
+.verified-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.download-tds-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFF;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 32px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1), -2px 2px 4px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.download-tds-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.download-certificates-text {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 16px 0;
+    text-align: left;
+}
+
+.tds-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.tds-year {
+    font-size: 16px;
+    margin: 0;
+}
+
+.tds-arrow {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}

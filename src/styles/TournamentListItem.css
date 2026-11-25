@@ -1,0 +1,238 @@
+.ludo-tournament-game-list .tournament-list .tournament-list-item {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	border: 3px solid #FFCA37;
+	border-radius: 10px;
+	overflow: hidden;
+	transition: 0.3s ease-in-out;
+	position: relative;
+	cursor: pointer;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled {
+	cursor: default;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .tournament-list-item-link {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	z-index: 1;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled .tournament-list-item-link {
+	cursor: default;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled {
+	border-color: #bcd7ff;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls {
+	flex: 0 0 45%;
+	background-color: #FFCA37;
+	transition: 0.3s ease-in-out;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled .list-ls {
+	background-color: #bcd7ff;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul {
+	padding: 15px 10px;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li {
+	list-style: none;
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	gap: 0 7px;
+	font-family: 'Poppins';
+	font-weight: 'bold';
+	color: #000;
+	transition: 0.3s ease-in-out;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled .list-ls ul li {
+	color: #FFCA37;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li .icon {
+	padding: 4px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	transition: 0.3s ease-in-out;
+	/* background-color: #ffffff; */
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled .list-ls ul li .icon {
+	background-color: transparent;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li .icon img {
+	width: 20px;
+	margin: auto;
+	display: block;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li .heading {
+	font-size: 14px;
+	font-weight: 600;
+	text-align: left;
+	text-transform: uppercase;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li .heading.firstprize {
+	font-size: 18px;
+	line-height: 1;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li .amount.firstprize {
+	font-size: 20px;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-ls ul li .amount {
+	font-size: 16px;
+	font-weight: 400;
+	text-align: left;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs {
+	flex: 0 0 55%;
+	padding: 15px 15px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 10px;
+	font-size: 14px;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .timer {
+	min-height: 22px;
+	text-align: left;
+	color: #d60000;
+	font-weight: 500;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entries {
+	text-align: left;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entries .heading {
+	font-size: 14px;
+	font-weight: 500;
+	text-align: left;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entries .progress-bar {
+	width: 100%;
+	height: 10px;
+	background-color: #d9d9d9;
+	border-radius: 5px;
+	overflow: hidden;
+	margin: 5px 0;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entries .progress-bar-fill {
+	height: 100%;
+	background-color: #FFCA37;
+	transition: width 0.3s ease-in-out;
+	border-radius: 5px;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entries .fill-amount {
+	font-size: 14px;
+	font-weight: 400;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entry-button button {
+	width: 100%;
+	font-family: 'Poppins';
+	font-size: 14px;
+	padding: 4px 8px;
+	font-weight: 400;
+	background-color: #FFCA37;
+	color: #000;
+	border: none;
+	box-shadow: none;
+	outline: none;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item.item-disabled .list-rs .tournament-entry-button button {
+	cursor: default;
+	opacity: 0.5;
+}
+
+.ludo-tournament-game-list .tournament-list .tournament-list-item .list-rs .tournament-entry-button.disabled button {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.tournament-entries-offcanvas ul {
+	padding: 0;
+	margin: 0;
+}
+
+.tournament-entries-offcanvas ul li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 14px;
+	margin-bottom: 8px;
+}
+
+.tournament-entries-offcanvas ul li span:first-child {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.tournament-entries-offcanvas ul li img {
+	width: 25px;
+	height: 25px;
+	margin-bottom: 2px;
+}
+
+.tournament-entries-offcanvas .low-balance-button {
+	font-size: 16px;
+	font-weight: 500;
+	padding: 12px 33px;
+	background-color: #D9D9D9 !important;
+	color: #000000 !important;
+	border-radius: 5px;
+	border: none;
+	box-shadow: none;
+	outline: none;
+	margin-bottom: 14px;
+	min-width: 220px;
+}
+
+.tournament-entries-offcanvas .low-balance-text {
+	font-size: 14px;
+	color: #ff0000;
+}
+
+.tournament-entry-multiplier {
+	position: absolute;
+	top: 16px;
+	right: 0;
+}
+
+.tournament-entry-multiplier span {
+	font-size: 12px;
+	font-weight: 500;
+	color: #fff;
+	background-color: #000;
+	padding: 4px 8px;
+	border-radius: 15px 0 0 15px;
+}

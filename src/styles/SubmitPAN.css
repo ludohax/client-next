@@ -1,0 +1,128 @@
+.pan-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px;
+  border-radius: 10px;
+  margin-top: 5%;
+  z-index: 1;
+}
+
+.pan-image {
+  width: 100px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.pan-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}
+
+.pan-submit-button {
+  margin-bottom: 10px;
+  background-color: #FFCA37;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  font-family: Poppins;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+.pan-submit-button:focus,
+.pan-submit-button:hover,
+.pan-submit-button:active {
+  background: none;
+  outline: none;
+  box-shadow: none;
+  background-color: #ffc000;
+  color: black;
+}
+
+.centered-form {
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%; */
+  /* padding-left: 20px;
+  padding-right: 20px; */
+}
+
+.custom-input-group {
+  border: 2px solid #ced4da;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  /* background: white; */
+  /* max-width: 400px; */
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.custom-input-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 8px 12px;
+  height: 100%;
+}
+
+.custom-input-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.custom-input {
+  border: none;
+  box-shadow: none !important;
+  flex-grow: 1;
+  padding: 8px 12px;
+  width: 100%;
+}
+
+.custom-input:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+.disabled-input {
+  background-color: #e9ecef;
+}
+
+.disabled-input span {
+  background-color: #e9ecef;
+}
+
+.pan-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.blub-image {
+  width: 18px;
+  height: 18px;
+}
+
+.link-pan-button {
+  margin-top: 15px;
+}
+
+.custom-offcanvas {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  overflow: hidden;
+}

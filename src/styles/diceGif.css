@@ -1,0 +1,10 @@
+.dice-container {
+    display: flex;
+    justify-content: center;
+    /* margin-bottom: 100px; */
+}
+
+.dice-gif {
+    width: 200px;
+    height: 200px;
+}

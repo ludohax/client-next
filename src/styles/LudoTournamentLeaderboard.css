@@ -1,0 +1,84 @@
+.tournament-leaderboard{}
+
+.tournament-leaderboard .leaderboard-item-id{
+    position: relative;
+}
+
+.tournament-leaderboard .leaderboard-item-id .won-medal{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    margin-left: auto;
+    text-align: right;
+    right: 0;
+}
+.tournament-leaderboard .leaderboard-item-id,
+.tournament-leaderboard .leaderboard-item-name{
+    text-align: left;
+}
+
+.tournament-leaderboard .leaderboard-item-score,
+.tournament-leaderboard .leaderboard-item-prize{
+    text-align: right;
+}
+
+.tournament-leaderboard th,
+.tournament-leaderboard td{
+    padding: 12px 10px;
+}
+
+.tournament-leaderboard thead{
+    background-color: #BCD7FF;
+}
+
+.tournament-leaderboard .hightlight-color{
+     background-color: #ddebff; 
+}
+
+.tournament-leaderboard .leaderboard-item-name.name-you{
+    font-weight: 600;
+}
+
+.tournament-leaderboard .leaderboard-item-image img{
+    width: 25px;
+    height: 25px;
+}
+
+.total-prize-won{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    gap: 10px;
+    color: #0056D4;
+    font-size: 18px;
+    font-weight: 600;
+    text-wrap: nowrap;
+}
+
+.total-prize-won img{
+    width: 38px;
+}
+
+.total-prize-won span{
+    color: black;
+}
+
+.total-prize-won::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("/media/top-winner-bg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    opacity: 0.2;
+    z-index: -1;
+    border-radius: 10px;
+}

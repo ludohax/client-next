@@ -1,0 +1,97 @@
+.bottom-sheet-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1000;
+    transition: opacity 0.3s ease;
+}
+
+.bottom-sheet-modal {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px 16px 0 0;
+    padding: 16px;
+    position: relative;
+    transform: translateY(100%);
+    transition: transform 0.3s ease-out;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.bottom-sheet-modal.visible {
+    transform: translateY(0);
+}
+
+/* Modal header styles */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.modal-header h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* Status content styles */
+.status-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 0;
+    text-align: center;
+}
+
+.status-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 16px;
+}
+
+.status-content h4 {
+    font-size: 20px;
+    margin: 8px 0;
+    font-weight: 600;
+}
+
+.status-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+/* Status-specific colors */
+.status-icon.success svg circle,
+.status-icon.success svg path {
+    stroke: #0DC143;
+}
+
+.status-icon.failed svg circle,
+.status-icon.failed svg path {
+    stroke: #E53935;
+}
+
+.status-icon.limit svg circle,
+.status-icon.limit text {
+    fill: #FFC107;
+    stroke: #FFC107;
+}

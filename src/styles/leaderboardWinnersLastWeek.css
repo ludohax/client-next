@@ -1,0 +1,209 @@
+.lastWeek-body {
+	background-color: white;
+	border-radius: 8px;
+	width: 100%;
+	/* min-width: 370px; */
+	max-width: 400px;
+	margin: 10px;
+	position: relative;
+}
+
+.lastWeek-close-btn {
+	top: -14px;
+	right: -10px;
+	width: 30px;
+	height: 30px;
+	background-color: black;
+	border: 3px solid white;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	padding: 0;
+	z-index: 9999;
+	position: absolute;
+}
+
+.lastWeek-header {
+	padding: 6px 15px;
+	color: black;
+	background-color: #face01;
+	font-family: 'exo2';
+	font-weight: 800;
+	font-size: 18px;
+	border-top-left-radius: 8px;
+	border-top-right-radius: 8px;
+}
+
+.lastWeek-date {
+	color: white;
+	background-color: #212529;
+	font-family: 'Poppins', sans-serif;
+	font-weight: 700;
+	font-size: 10px;
+	margin: 0 100px;
+	padding: 3px 10px;
+	border-bottom-left-radius: 8px;
+	border-bottom-right-radius: 8px;
+}
+
+.lastWeek-avatar {
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	border: 2px solid #face01;
+	background-color: #f8f8f8;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+}
+
+.lastWeek-2and3-place {
+	position: absolute;
+	bottom: -8px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 2;
+}
+
+.lastWeek-winner-name {
+	color: #ffbb00;
+	font-family: 'Poppins';
+	font-size: 15px;
+	font-weight: 600;
+	text-align: center;
+	min-width: 119px;
+	max-width: 120px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin: 0 auto;
+	display: block;
+}
+
+.lastWeek-1-winner-name {
+	color: #ffbb00;
+	font-family: 'Poppins';
+	font-size: 16px;
+	font-weight: 600;
+	text-align: center;
+	max-width: 200px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin: 0 auto;
+	display: block;
+}
+
+.lastWeek-1-winner-prize {
+	font-family: 'Poppins';
+	font-weight: 700;
+	font-size: 18px;
+	color: #000;
+	margin-bottom: 5px;
+}
+
+.lastWeek-2and3-winner-prize {
+	font-family: 'Poppins';
+	font-weight: 400;
+	font-size: 16px;
+	color: #000;
+}
+
+.lastWeek-back-next-btn {
+	width: 30px;
+	height: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	transition: all 0.2s ease;
+	opacity: 0.85;
+}
+
+.lastWeek-back-next-btn:hover {
+	opacity: 1;
+	transform: scale(1.05);
+}
+
+.lastWeek-back-next-btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.lastWeekCheckout {
+	font-family: 'Poppins';
+	background-color: #face01;
+	color: black;
+	border-radius: 10px;
+	padding: 8px 5px;
+}
+
+.lastWeekCheckout.btn {
+	background-color: #face01 !important;
+	color: black !important;
+	border: none !important;
+}
+
+.lastWeekCheckout.btn:active,
+.lastWeekCheckout.btn:focus {
+	background-color: #face01 !important;
+	color: black !important;
+	box-shadow: none !important;
+}
+
+.slides-container-wrapper {
+	overflow: hidden;
+	position: relative;
+	width: 100%;
+}
+
+.slides-container {
+	display: flex;
+	width: 100%;
+	position: relative;
+	transition: transform 0.3s ease;
+}
+
+.slide-item {
+	min-width: 100%;
+	flex: 0 0 100%;
+}
+
+.sliding-next {
+	animation: slideLeft 0.3s forwards;
+}
+
+.sliding-prev {
+	animation: slideRight 0.3s forwards;
+}
+
+@keyframes slideLeft {
+	from {
+		transform: translateX(0);
+	}
+
+	to {
+		transform: translateX(-100%);
+	}
+}
+
+@keyframes slideRight {
+	from {
+		transform: translateX(0);
+	}
+
+	to {
+		transform: translateX(100%);
+	}
+}
+
+.d-flex div[style*='border-radius: 50%'] {
+	transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.d-flex div[style*='border-radius: 50%']:hover {
+	transform: scale(1.2);
+}
