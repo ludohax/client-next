@@ -49,4 +49,12 @@ For staging acceptance, exercise a complete match and reconnect in each game, SM
 
 ## Indexing and release
 
-The default development build serves `noindex` and a disallow-all robots file. Production metadata uses `NEXT_PUBLIC_APP_ENV=PROD` and `NEXT_PUBLIC_SITE_ORIGIN`. The sitemap lists the canonical public pages. The repository includes local Next.js build and start commands. Hosting, domain cutover and payment callback changes require a separate release.
+The default development build serves `noindex` and a disallow-all robots file. Production metadata uses `NEXT_PUBLIC_APP_ENV=PROD` and `NEXT_PUBLIC_SITE_ORIGIN`. The sitemap lists the canonical public pages.
+
+For the staging Worker, set `NEXT_PUBLIC_APP_ENV=STAGING` and `NEXT_PUBLIC_SITE_ORIGIN` to its HTTPS origin in the Cloudflare build variables. Cloudflare's Worker name must match `name` in `wrangler.jsonc`. Keep the existing `npm run build` script for Next.js because OpenNext calls it internally.
+
+| Workers Builds field | Command |
+| --- | --- |
+| Build command | `npx opennextjs-cloudflare build` |
+| Deploy command | `npx opennextjs-cloudflare deploy` |
+| Preview command for branches | `npx opennextjs-cloudflare populateCache local && npx wrangler preview` |
